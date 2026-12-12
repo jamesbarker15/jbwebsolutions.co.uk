@@ -135,6 +135,19 @@
   .contact .lead { margin:0 auto; }
   .contact .actions { justify-content:center; }
 
+  .form { max-width:640px; margin:36px auto 0; text-align:left; display:grid; gap:16px; }
+  .form .row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .form label { display:grid; gap:6px; font-size:14px; color:var(--muted); }
+  .form .opt { color:#64748b; }
+  .form input, .form textarea { font:inherit; color:var(--text); background:rgba(5,10,20,.7); border:1px solid var(--line); border-radius:10px; padding:12px 14px; resize:vertical; }
+  .form input:focus, .form textarea:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(34,211,166,.18); }
+  .form .btn { justify-self:start; border:0; cursor:pointer; font-size:16px; }
+  .form .btn:disabled { opacity:.6; cursor:wait; }
+  .form .note { font-size:13.5px; color:var(--muted); }
+  .form .note.ok { color:var(--accent); font-size:16px; }
+  .form .note.err { color:#f87171; }
+  .hp { position:absolute; left:-9999px; }
+  @media (max-width:640px) { .form .row { grid-template-columns:1fr; } }
   footer { padding:40px 0; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
   footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
 
@@ -261,9 +274,19 @@
       <div class="kicker">// GET IN TOUCH</div>
       <h2>Not sure where you stand?</h2>
       <p class="lead">Tell me a little about your business and what's worrying you. I'll reply within one working day, and the first call is free.</p>
-      <div class="actions">
-        <a class="btn" href="mailto:contact@jbwebsolutions.co.uk?subject=Security%20enquiry">contact@jbwebsolutions.co.uk</a>
-      </div>
+      <!-- ponytail: Formspree handles delivery + spam; swap action URL if you ever self-host -->
+      <form id="cf" class="form" action="https://formspree.io/f/mgayabpn" method="POST">
+        <div class="row">
+          <label>Name<input name="name" required maxlength="100" autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
+        </div>
+        <label><span>Company <span class="opt">(optional)</span></span><input name="company" maxlength="150" autocomplete="organization"></label>
+        <label>How can I help?<textarea name="message" required maxlength="4000" rows="5"></textarea></label>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+        <input type="hidden" name="_subject" value="New enquiry – jbwebsolutions.co.uk">
+        <button class="btn" type="submit">Send message →</button>
+        <p class="note" id="cf-status" role="status">Prefer email? <a href="mailto:contact@jbwebsolutions.co.uk">contact@jbwebsolutions.co.uk</a>. Your details are only used to reply to you and are delivered via Formspree.</p>
+      </form>
     </div>
   </div>
 </section>
@@ -291,6 +314,22 @@ document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove'
   c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
   c.style.setProperty('--my', (e.clientY - r.top) + 'px');
 }));
+
+/* contact form: submit in-page; without JS it still posts normally */
+const cf = document.getElementById('cf'), st = document.getElementById('cf-status');
+cf.addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = cf.querySelector('button'); btn.disabled = true; btn.textContent = 'Sending…';
+  try {
+    const r = await fetch(cf.action, { method:'POST', body:new FormData(cf), headers:{ Accept:'application/json' } });
+    if (!r.ok) throw 0;
+    cf.querySelectorAll('label,.row,button').forEach(el => el.remove());
+    st.className = 'note ok'; st.textContent = '✔ Thanks, message received. I\'ll reply within one working day.';
+  } catch {
+    btn.disabled = false; btn.textContent = 'Send message →';
+    st.className = 'note err'; st.innerHTML = 'Sorry, that didn\'t send. Please email <a href="mailto:contact@jbwebsolutions.co.uk">contact@jbwebsolutions.co.uk</a>.';
+  }
+});
 
 /* network canvas: nodes, links, travelling packets, cursor lights nodes up */
 (() => {
