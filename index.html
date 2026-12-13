@@ -3,168 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JB CyberSecurity | DevSecOps &amp; Cyber Security Consultancy – Uxbridge, Iver, Langley</title>
-<meta name="description" content="Independent cyber security and DevSecOps consultancy serving Uxbridge, Iver, Langley, Slough, West Drayton, Gerrards Cross and West London. SC cleared, AWS Security certified.">
+<title>JB Web Solutions | Websites &amp; Web Apps for Small Businesses – Uxbridge, Iver, Langley</title>
+<meta name="description" content="Fast, secure websites and bespoke web apps for small businesses in Uxbridge, Iver, Langley, Slough and West London, built by a security professional. Plus cyber security consulting.">
 <link rel="canonical" href="https://jbwebsolutions.co.uk/">
-<meta name="theme-color" content="#050a14">
-<meta property="og:title" content="JB CyberSecurity – DevSecOps Consultancy">
-<meta property="og:description" content="Practical cyber security and DevSecOps for small and growing businesses in Uxbridge, Iver, Langley and West London.">
+<meta name="theme-color" content="#070b17">
+<meta property="og:title" content="JB Web Solutions – Websites &amp; Web Apps for Small Businesses">
+<meta property="og:description" content="Fast, secure websites and bespoke web apps for small businesses in Uxbridge, Iver, Langley and West London.">
 <meta property="og:url" content="https://jbwebsolutions.co.uk/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z' fill='%2322d3a6'/></svg>">
+<meta property="og:image" content="https://jbwebsolutions.co.uk/img/apex.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%237c6cff'/><path d='m12 11-5 5 5 5M20 11l5 5-5 5' stroke='white' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "name": "JB CyberSecurity",
+  "name": "JB Web Solutions",
   "url": "https://jbwebsolutions.co.uk/",
-  "email": "contact@jbwebsolutions.co.uk",
-  "description": "Cyber security and DevSecOps consultancy.",
+  "email": "info@jbwebsolutions.co.uk",
+  "description": "Website design, bespoke web applications and cyber security consulting for small businesses.",
   "address": {"@type": "PostalAddress", "addressLocality": "Uxbridge", "addressRegion": "Greater London", "addressCountry": "GB"},
-  "areaServed": ["Uxbridge","Iver","Langley","Slough","West Drayton","Cowley","Denham","Gerrards Cross","Ickenham","Hillingdon","Hayes","Ruislip"]
+  "areaServed": ["Uxbridge","Iver","Langley","Slough","West Drayton","Cowley","Denham","Gerrards Cross","Ickenham","Hillingdon","Hayes","Ruislip"],
+  "knowsAbout": ["Web design","Web application development","Cyber security","DevSecOps","AWS"]
 }
 </script>
 <style>
   :root {
-    --bg:#050a14; --panel:rgba(14,22,40,.72); --line:rgba(120,160,220,.14);
-    --text:#e8eef9; --muted:#93a1bd; --accent:#22d3a6; --accent2:#38bdf8; --warn:#fbbf24;
+    --bg:#070b17; --bg2:#0b1122; --panel:rgba(18,25,48,.7); --line:rgba(140,160,230,.14);
+    --text:#eef1fb; --muted:#97a2c2; --a:#7c6cff; --b:#22d3ee; --c:#34d399;
+    --grad:linear-gradient(100deg,var(--a),var(--b));
     --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   }
   * { box-sizing:border-box; margin:0; }
   html { scroll-behavior:smooth; }
-  body { font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); overflow-x:hidden; }
-  a { color:var(--accent); }
+  body { font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+  a { color:var(--b); }
+  img { max-width:100%; display:block; }
   .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+  .grad { background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; }
 
   /* header */
   header { position:fixed; inset:0 0 auto; z-index:10; transition:background .3s, border-color .3s; border-bottom:1px solid transparent; }
-  header.scrolled { background:rgba(5,10,20,.82); backdrop-filter:blur(12px); border-color:var(--line); }
-  header .wrap { display:flex; justify-content:space-between; align-items:center; height:70px; }
-  .logo { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:.3px; color:var(--text); text-decoration:none; font-size:18px; }
-  .logo svg { width:26px; height:26px; filter:drop-shadow(0 0 8px rgba(34,211,166,.6)); }
-  .logo span { color:var(--accent); }
-  nav a { color:var(--muted); text-decoration:none; margin-left:28px; font-size:15px; transition:color .2s; }
+  header.scrolled { background:rgba(7,11,23,.85); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-color:var(--line); }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; height:68px; }
+  .logo { display:flex; align-items:center; gap:10px; font-weight:800; color:var(--text); text-decoration:none; font-size:18px; letter-spacing:-.2px; }
+  .logo .mark { width:32px; height:32px; border-radius:9px; background:var(--grad); display:grid; place-items:center; box-shadow:0 6px 20px -6px var(--a); }
+  .logo .mark svg { width:18px; height:18px; }
+  .logo b { font-weight:800; } .logo span { color:var(--muted); font-weight:600; }
+  .logo div, nav a { white-space:nowrap; }
+  nav a { color:var(--muted); text-decoration:none; margin-left:26px; font-size:15px; transition:color .2s; }
   nav a:hover { color:var(--text); }
-  nav a.cta { color:var(--bg); background:var(--accent); padding:8px 16px; border-radius:8px; font-weight:700; }
+  nav a.cta { color:#fff; background:var(--grad); padding:9px 16px; border-radius:9px; font-weight:700; }
 
   /* hero */
-  .hero { position:relative; min-height:100vh; display:flex; align-items:center; overflow:hidden; padding:110px 0 80px; }
-  #net { position:absolute; inset:0; width:100%; height:100%; }
-  .hero::before { /* grid */
-    content:""; position:absolute; inset:0;
-    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-    background-size:56px 56px; mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 75%);
-    opacity:.5; pointer-events:none;
-  }
-  .hero::after { /* sweep */
-    content:""; position:absolute; left:0; right:0; height:180px; top:-180px; pointer-events:none;
-    background:linear-gradient(180deg,transparent,rgba(34,211,166,.07),transparent);
-    animation:sweep 7s linear infinite;
-  }
-  @keyframes sweep { to { top:100%; } }
-  .glow { position:absolute; width:620px; height:620px; border-radius:50%; filter:blur(90px); opacity:.22; pointer-events:none; }
-  .glow.a { background:var(--accent); top:-160px; left:-160px; }
-  .glow.b { background:var(--accent2); bottom:-260px; right:-120px; opacity:.16; }
-  .hero .wrap { position:relative; z-index:2; display:grid; grid-template-columns:1.1fr .9fr; gap:56px; align-items:center; width:100%; }
-  .eyebrow { display:inline-flex; align-items:center; gap:10px; font-family:var(--mono); color:var(--accent); font-size:13px; letter-spacing:1px; border:1px solid rgba(34,211,166,.35); background:rgba(34,211,166,.07); padding:6px 12px; border-radius:999px; }
-  .dot { width:8px; height:8px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 0 rgba(34,211,166,.7); animation:ping 2s infinite; }
-  @keyframes ping { 70% { box-shadow:0 0 0 10px rgba(34,211,166,0); } 100% { box-shadow:0 0 0 0 rgba(34,211,166,0); } }
-  h1 { font-size:clamp(38px,5.4vw,66px); line-height:1.04; letter-spacing:-1.5px; margin:22px 0 22px; }
-  .grad { background:linear-gradient(90deg,var(--accent),var(--accent2) 60%,#a78bfa); -webkit-background-clip:text; background-clip:text; color:transparent; }
-  .lead { color:var(--muted); font-size:19px; max-width:56ch; }
-  .actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:34px; }
-  .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:10px; background:var(--accent); color:#03231b; font-weight:700; text-decoration:none; transition:transform .15s, box-shadow .2s; box-shadow:0 8px 30px -8px rgba(34,211,166,.6); }
-  .btn:hover { transform:translateY(-2px); box-shadow:0 12px 40px -8px rgba(34,211,166,.8); }
-  .btn.ghost { background:rgba(255,255,255,.03); border:1px solid var(--line); color:var(--text); box-shadow:none; }
-  .btn.ghost:hover { border-color:rgba(34,211,166,.5); }
-  .badges { display:flex; flex-wrap:wrap; gap:10px; margin-top:34px; }
-  .badge { font-family:var(--mono); border:1px solid var(--line); background:rgba(255,255,255,.02); border-radius:6px; padding:5px 11px; font-size:12.5px; color:var(--muted); }
-  .badge b { color:var(--accent); font-weight:500; }
+  .hero { position:relative; min-height:100svh; display:flex; align-items:center; padding:110px 0 70px; overflow:hidden; }
+  .blob { position:absolute; border-radius:50%; filter:blur(70px); opacity:.35; pointer-events:none; will-change:transform; }
+  .blob.one { width:520px; height:520px; background:var(--a); top:-140px; left:-120px; animation:drift 18s ease-in-out infinite alternate; }
+  .blob.two { width:460px; height:460px; background:var(--b); bottom:-180px; right:-100px; opacity:.22; animation:drift 22s ease-in-out infinite alternate-reverse; }
+  @keyframes drift { to { transform:translate(80px,60px) scale(1.15); } }
+  .hero::before { content:""; position:absolute; inset:0; pointer-events:none;
+    background-image:radial-gradient(rgba(255,255,255,.09) 1px,transparent 1px); background-size:26px 26px;
+    mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 20%,transparent 75%); -webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 40%,#000 20%,transparent 75%); }
+  .hero .wrap { position:relative; display:grid; grid-template-columns:1.05fr .95fr; gap:60px; align-items:center; width:100%; }
+  .pill { display:inline-flex; align-items:center; gap:8px; font-size:13px; color:var(--muted); border:1px solid var(--line); background:rgba(255,255,255,.03); padding:6px 13px; border-radius:999px; }
+  .pill i { width:7px; height:7px; border-radius:50%; background:var(--c); box-shadow:0 0 0 4px rgba(52,211,153,.18); }
+  h1 { font-size:clamp(38px,5.6vw,68px); line-height:1.03; letter-spacing:-2px; margin:20px 0; }
+  .rot { display:inline-grid; vertical-align:bottom; }
+  .rot span { grid-area:1/1; background:var(--grad); -webkit-background-clip:text; background-clip:text; color:transparent; opacity:0; transform:translateY(.4em); animation:rot 12s infinite; }
+  .rot span:nth-child(2) { animation-delay:3s; } .rot span:nth-child(3) { animation-delay:6s; } .rot span:nth-child(4) { animation-delay:9s; }
+  @keyframes rot { 0% { opacity:0; transform:translateY(.4em); } 3%,22% { opacity:1; transform:none; } 25%,100% { opacity:0; transform:translateY(-.4em); } }
+  .lead { color:var(--muted); font-size:19px; max-width:54ch; }
+  .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 24px; border-radius:11px; background:var(--grad); color:#fff; font-weight:700; text-decoration:none; border:0; font-size:16px; cursor:pointer; transition:transform .15s, box-shadow .2s; box-shadow:0 10px 30px -10px var(--a); }
+  .btn:hover { transform:translateY(-2px); box-shadow:0 14px 36px -10px var(--a); }
+  .btn.ghost { background:rgba(255,255,255,.04); border:1px solid var(--line); box-shadow:none; color:var(--text); }
+  .trust { display:flex; flex-wrap:wrap; gap:18px; margin-top:34px; color:var(--muted); font-size:14px; }
+  .trust span::before { content:"✓ "; color:var(--c); font-weight:700; }
 
-  /* terminal */
-  .term { background:rgba(6,12,24,.86); border:1px solid rgba(34,211,166,.25); border-radius:14px; backdrop-filter:blur(8px); box-shadow:0 30px 80px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.02),0 0 60px -10px rgba(34,211,166,.25); overflow:hidden; transform:perspective(1200px) rotateY(-6deg) rotateX(2deg); }
-  .term-bar { display:flex; align-items:center; gap:7px; padding:12px 14px; border-bottom:1px solid var(--line); background:rgba(255,255,255,.02); }
-  .term-bar i { width:11px; height:11px; border-radius:50%; background:#ff5f57; }
-  .term-bar i:nth-child(2) { background:#febc2e; } .term-bar i:nth-child(3) { background:#28c840; }
-  .term-bar span { margin-left:10px; font:12px var(--mono); color:var(--muted); }
-  .term pre { font:13.5px/1.75 var(--mono); padding:18px 20px 22px; min-height:330px; white-space:pre-wrap; color:#c9d6ee; }
-  .term .p { color:var(--accent); } .term .ok { color:var(--accent); } .term .w { color:var(--warn); } .term .c { color:var(--accent2); } .term .m { color:#64748b; }
-  .cursor { display:inline-block; width:8px; height:16px; background:var(--accent); vertical-align:-3px; animation:blink 1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity:0; } }
-  .bar { display:inline-block; height:8px; width:160px; background:rgba(255,255,255,.06); border-radius:4px; vertical-align:middle; overflow:hidden; }
-  .bar > b { display:block; height:100%; background:linear-gradient(90deg,var(--warn),var(--accent)); transition:width 1.4s ease; }
-
-  .scroll-hint { position:absolute; bottom:26px; left:50%; transform:translateX(-50%); z-index:2; font:12px var(--mono); color:var(--muted); letter-spacing:2px; animation:bob 2s ease-in-out infinite; text-decoration:none; }
-  @keyframes bob { 50% { transform:translate(-50%,6px); } }
-
-  /* stats strip */
-  .stats { border-block:1px solid var(--line); background:rgba(255,255,255,.015); }
-  .stats .wrap { display:grid; grid-template-columns:repeat(4,1fr); }
-  .stat { padding:30px 10px; text-align:center; border-right:1px solid var(--line); }
-  .stat:last-child { border-right:0; }
-  .stat b { display:block; font-size:30px; font-family:var(--mono); color:var(--text); }
-  .stat span { color:var(--muted); font-size:14px; }
+  /* animated browser mock: transform/opacity only, so it stays cheap on phones */
+  .mock { position:relative; }
+  .browser { background:#0d1428; border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:0 40px 90px -30px rgba(0,0,0,.9), 0 0 0 1px rgba(255,255,255,.02); }
+  .bar { display:flex; align-items:center; gap:6px; padding:11px 13px; border-bottom:1px solid var(--line); background:rgba(255,255,255,.025); }
+  .bar i { width:10px; height:10px; border-radius:50%; background:#ff5f57; } .bar i:nth-child(2) { background:#febc2e; } .bar i:nth-child(3) { background:#28c840; }
+  .url { margin-left:10px; flex:1; font:12px var(--mono); color:var(--muted); background:rgba(255,255,255,.04); border-radius:6px; padding:4px 10px; }
+  .url b { color:var(--c); font-weight:500; }
+  .page { padding:18px; display:grid; gap:12px; }
+  .sk { border-radius:8px; background:rgba(255,255,255,.07); opacity:0; animation:build 9s infinite; }
+  .nav-sk { height:12px; width:100%; display:flex; justify-content:space-between; background:none; }
+  .nav-sk b, .nav-sk em { display:block; height:12px; border-radius:6px; background:rgba(255,255,255,.12); }
+  .nav-sk b { width:28%; background:var(--grad); } .nav-sk em { width:40%; }
+  .hero-sk { height:118px; position:relative; overflow:hidden; background:linear-gradient(120deg,rgba(124,108,255,.55),rgba(34,211,238,.45)); animation-delay:.6s; }
+  .hero-sk::after { content:""; position:absolute; left:16px; right:45%; top:22px; height:12px; border-radius:6px; background:rgba(255,255,255,.75); box-shadow:0 22px 0 rgba(255,255,255,.45), 0 52px 0 -2px rgba(255,255,255,.9); }
+  .cards-sk { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; background:none; animation-delay:1.2s; }
+  .cards-sk div { height:70px; border-radius:8px; background:rgba(255,255,255,.07); border:1px solid var(--line); }
+  .line-sk { height:10px; width:85%; animation-delay:1.8s; } .line-sk.s { width:60%; animation-delay:2.1s; }
+  @keyframes build { 0% { opacity:0; transform:translateY(10px); } 8%,88% { opacity:1; transform:none; } 96%,100% { opacity:0; } }
+  .float { position:absolute; display:flex; align-items:center; gap:10px; background:rgba(13,20,40,.92); border:1px solid var(--line); border-radius:12px; padding:10px 14px; font-size:13px; box-shadow:0 18px 40px -16px rgba(0,0,0,.8); opacity:0; animation:pop 9s infinite; }
+  .float b { font:700 18px var(--mono); }
+  .float small { display:block; color:var(--muted); font-size:11.5px; line-height:1.2; }
+  .f1 { left:-28px; bottom:54px; animation-delay:2.6s; } .f1 b { color:var(--c); }
+  .f2 { right:-22px; top:70px; animation-delay:3.2s; }
+  .f2 .sh { width:28px; height:28px; border-radius:8px; display:grid; place-items:center; background:rgba(52,211,153,.15); color:var(--c); }
+  .f3 { right:24px; bottom:-20px; animation-delay:3.8s; } .f3 b { color:var(--b); }
+  @keyframes pop { 0% { opacity:0; transform:scale(.85) translateY(8px); } 6%,85% { opacity:1; transform:none; } 93%,100% { opacity:0; } }
 
   /* sections */
-  section.block { padding:110px 0; position:relative; }
-  .kicker { font:13px var(--mono); color:var(--accent); letter-spacing:1px; }
-  h2 { font-size:clamp(30px,3.6vw,42px); letter-spacing:-.8px; margin:10px 0 14px; }
+  section.block { padding:100px 0; }
+  .kicker { font:600 13px var(--mono); letter-spacing:1px; color:var(--b); text-transform:uppercase; }
+  h2 { font-size:clamp(30px,3.8vw,44px); letter-spacing:-1px; line-height:1.1; margin:10px 0 14px; }
   .muted { color:var(--muted); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; margin-top:48px; }
-  .card { position:relative; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:30px; transition:transform .25s, border-color .25s; overflow:hidden; }
-  .card::before { content:""; position:absolute; inset:0; background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(34,211,166,.12),transparent 40%); opacity:0; transition:opacity .3s; pointer-events:none; }
-  .card:hover { transform:translateY(-4px); border-color:rgba(34,211,166,.4); }
-  .card:hover::before { opacity:1; }
-  .card .ico { width:44px; height:44px; border-radius:10px; display:grid; place-items:center; background:rgba(34,211,166,.1); border:1px solid rgba(34,211,166,.3); margin-bottom:18px; }
-  .card .ico svg { width:22px; height:22px; stroke:var(--accent); fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .head { max-width:640px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:44px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:28px; transition:transform .25s, border-color .25s; }
+  .card:hover { transform:translateY(-4px); border-color:rgba(124,108,255,.5); }
+  .ico { width:46px; height:46px; border-radius:12px; display:grid; place-items:center; background:rgba(124,108,255,.13); border:1px solid rgba(124,108,255,.35); margin-bottom:18px; }
+  .ico svg { width:22px; height:22px; stroke:#b3a9ff; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+  .card.sec .ico { background:rgba(52,211,153,.12); border-color:rgba(52,211,153,.35); } .card.sec .ico svg { stroke:var(--c); }
   .card h3 { font-size:19px; margin-bottom:8px; }
   .card p { color:var(--muted); font-size:15.5px; }
+  .card ul { margin-top:12px; padding-left:18px; color:var(--muted); font-size:14.5px; }
 
-  .about { display:grid; grid-template-columns:.9fr 1.1fr; gap:56px; align-items:center; }
-  .timeline { border-left:1px solid var(--line); padding-left:26px; display:grid; gap:26px; }
-  .timeline div { position:relative; }
-  .timeline div::before { content:""; position:absolute; left:-31px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--accent); box-shadow:0 0 12px var(--accent); }
-  .timeline small { font:12px var(--mono); color:var(--accent); }
-  .timeline p { color:var(--muted); font-size:15px; }
+  /* work */
+  .work { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:44px; }
+  .proj { display:block; text-decoration:none; color:inherit; background:var(--panel); border:1px solid var(--line); border-radius:18px; overflow:hidden; transition:transform .25s, border-color .25s; }
+  .proj:hover { transform:translateY(-5px); border-color:rgba(34,211,238,.5); }
+  .shot { aspect-ratio:16/10; overflow:hidden; border-bottom:1px solid var(--line); background:#0d1428; }
+  .shot img { width:100%; height:100%; object-fit:cover; object-position:top; transition:transform .6s ease; }
+  .proj:hover .shot img { transform:scale(1.04); }
+  .proj .body { padding:22px 24px 26px; }
+  .proj h3 { font-size:19px; margin-bottom:6px; }
+  .proj p { color:var(--muted); font-size:15px; }
+  .tags { display:flex; flex-wrap:wrap; gap:6px; margin-top:14px; }
+  .tags span { font:12px var(--mono); color:var(--muted); border:1px solid var(--line); border-radius:6px; padding:3px 8px; }
+  .visit { display:inline-block; margin-top:14px; font-size:14px; font-weight:600; color:var(--b); }
 
-  .areas { display:flex; flex-wrap:wrap; gap:12px; margin-top:36px; list-style:none; padding:0; }
-  .areas li { font-family:var(--mono); font-size:14px; padding:10px 16px; border:1px solid var(--line); border-radius:8px; background:var(--panel); }
-  .areas li::before { content:"◉ "; color:var(--accent); }
+  /* process */
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:44px; counter-reset:s; }
+  .step { position:relative; padding:24px; border-radius:16px; border:1px solid var(--line); background:linear-gradient(180deg,rgba(255,255,255,.03),transparent); }
+  .step::before { counter-increment:s; content:"0" counter(s); font:700 14px var(--mono); color:transparent; background:var(--grad); -webkit-background-clip:text; background-clip:text; }
+  .step h3 { font-size:17px; margin:8px 0 6px; }
+  .step p { color:var(--muted); font-size:14.5px; }
 
-  .contact { text-align:center; border:1px solid rgba(34,211,166,.3); border-radius:22px; padding:70px 30px; background:radial-gradient(ellipse at top,rgba(34,211,166,.14),transparent 60%),var(--panel); }
+  /* about */
+  .about { display:grid; grid-template-columns:1.1fr .9fr; gap:50px; align-items:center; }
+  .facts { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .fact { padding:22px; border-radius:14px; border:1px solid var(--line); background:var(--panel); }
+  .fact b { display:block; font:700 26px var(--mono); }
+  .fact span { color:var(--muted); font-size:14px; }
+
+  .areas { display:flex; flex-wrap:wrap; gap:10px; margin-top:28px; list-style:none; padding:0; }
+  .areas li { font-size:14px; padding:8px 14px; border:1px solid var(--line); border-radius:999px; background:var(--panel); color:var(--muted); }
+
+  /* contact */
+  .contact { border:1px solid rgba(124,108,255,.35); border-radius:24px; padding:60px 32px; background:radial-gradient(ellipse at top,rgba(124,108,255,.2),transparent 60%),var(--panel); text-align:center; }
   .contact .lead { margin:0 auto; }
-  .contact .actions { justify-content:center; }
-
-  .form { max-width:640px; margin:36px auto 0; text-align:left; display:grid; gap:16px; }
+  .form { max-width:640px; margin:34px auto 0; text-align:left; display:grid; gap:16px; }
   .form .row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   .form label { display:grid; gap:6px; font-size:14px; color:var(--muted); }
-  .form .opt { color:#64748b; }
-  .form input, .form textarea { font:inherit; color:var(--text); background:rgba(5,10,20,.7); border:1px solid var(--line); border-radius:10px; padding:12px 14px; resize:vertical; }
-  .form input:focus, .form textarea:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(34,211,166,.18); }
-  .form .btn { justify-self:start; border:0; cursor:pointer; font-size:16px; }
+  .form .opt { color:#66708f; }
+  .form input, .form textarea, .form select { font:inherit; color:var(--text); background:rgba(7,11,23,.75); border:1px solid var(--line); border-radius:10px; padding:12px 14px; resize:vertical; }
+  .form input:focus, .form textarea:focus, .form select:focus { outline:none; border-color:var(--a); box-shadow:0 0 0 3px rgba(124,108,255,.25); }
+  .form .btn { justify-self:start; }
   .form .btn:disabled { opacity:.6; cursor:wait; }
-  .form .note { font-size:13.5px; color:var(--muted); }
-  .form .note.ok { color:var(--accent); font-size:16px; }
-  .form .note.err { color:#f87171; }
+  .note { font-size:13.5px; color:var(--muted); }
+  .note.ok { color:var(--c); font-size:16px; } .note.err { color:#f87171; }
   .hp { position:absolute; left:-9999px; }
-  @media (max-width:640px) { .form .row { grid-template-columns:1fr; } }
-  footer { padding:40px 0; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
-  footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
 
-  .reveal { opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s ease; }
+  footer { padding:36px 0; color:var(--muted); font-size:14px; border-top:1px solid var(--line); }
+  footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  footer a { color:var(--muted); }
+
+  .reveal { opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity:1; transform:none; }
 
-  @media (max-width:900px) {
+  @media (max-width:960px) {
     .hero .wrap, .about { grid-template-columns:1fr; }
-    .term { transform:none; }
-    .stats .wrap { grid-template-columns:repeat(2,1fr); }
-    .stat:nth-child(2) { border-right:0; }
-    .stat:nth-child(-n+2) { border-bottom:1px solid var(--line); }
+    .mock { max-width:520px; margin:10px auto 0; width:100%; }
+    .work { grid-template-columns:1fr; max-width:560px; margin-inline:auto; }
+    .steps { grid-template-columns:1fr 1fr; }
     nav a:not(.cta) { display:none; }
+  }
+  @media (max-width:600px) {
+    .blob { filter:blur(50px); }
+    .f1 { left:-6px; } .f2 { right:-6px; } .f3 { right:10px; }
+    .steps, .form .row, .facts { grid-template-columns:1fr; }
+    .lead { font-size:17px; }
+    .logo { font-size:16px; } nav a.cta { padding:8px 12px; font-size:14px; }
+    .pill { font-size:12px; }
   }
   @media (prefers-reduced-motion:reduce) {
     *, *::before, *::after { animation:none !important; transition:none !important; }
-    .reveal { opacity:1; transform:none; }
+    .sk, .float, .reveal { opacity:1; transform:none; }
+    .rot span { opacity:0; } .rot span:first-child { opacity:1; transform:none; }
   }
 </style>
 </head>
@@ -172,120 +201,156 @@
 
 <header id="top">
   <div class="wrap">
-    <a class="logo" href="#">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 4 7v8c0 7.5 5.1 13.4 12 15 6.9-1.6 12-7.5 12-15V7z" fill="#22d3a6"/><path d="m11 16 3.5 3.5L21 13" stroke="#050a14" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <div>JB<span>Cyber</span>Security</div>
+    <a class="logo" href="#" aria-label="JB Web Solutions home">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg></span>
+      <div><b>JB</b> <span>Web Solutions</span></div>
     </a>
     <nav aria-label="Main">
       <a href="#services">Services</a>
+      <a href="#work">Work</a>
       <a href="#about">About</a>
-      <a href="#areas">Areas</a>
-      <a class="cta" href="#contact">Free call</a>
+      <a class="cta" href="#contact">Get a quote</a>
     </nav>
   </div>
 </header>
 
 <main>
 <section class="hero">
-  <canvas id="net" aria-hidden="true"></canvas>
-  <div class="glow a"></div><div class="glow b"></div>
+  <div class="blob one"></div><div class="blob two"></div>
   <div class="wrap">
     <div>
-      <div class="eyebrow"><span class="dot"></span>CYBER SECURITY · DEVSECOPS · UXBRIDGE</div>
-      <h1>Find the gaps <span class="grad">before attackers do.</span></h1>
-      <p class="lead">Hands-on cyber security and DevSecOps for small and growing businesses across Uxbridge, Iver, Langley and West London. Plain English, no scare tactics, and fixes, not just findings.</p>
+      <div class="pill"><i></i>Taking on new projects · Uxbridge &amp; West London</div>
+      <h1>Websites and web apps that
+        <span class="rot"><span>win you work.</span><span>save you time.</span><span>load in a blink.</span><span>stay secure.</span></span>
+      </h1>
+      <p class="lead">I design and build fast, good-looking websites and bespoke web apps for small businesses: quote forms, booking systems, customer portals. Built by a cyber security professional, so they're secure from day one.</p>
       <div class="actions">
-        <a class="btn" href="#contact">Book a free 30-min call →</a>
-        <a class="btn ghost" href="#services">Explore services</a>
+        <a class="btn" href="#contact">Get a free quote →</a>
+        <a class="btn ghost" href="#work">See recent work</a>
       </div>
-      <div class="badges">
-        <span class="badge"><b>✓</b> SC Cleared</span>
-        <span class="badge"><b>✓</b> AWS Security – Specialty</span>
-        <span class="badge"><b>✓</b> ISO 27001</span>
-        <span class="badge"><b>✓</b> Ex-Met Police</span>
-      </div>
+      <div class="trust"><span>Fixed prices</span><span>Mobile-first</span><span>Hosting &amp; care</span><span>Security built in</span></div>
     </div>
 
-    <div class="term" role="img" aria-label="Animated terminal showing an example security audit improving a score from 58 to 94">
-      <div class="term-bar"><i></i><i></i><i></i><span>jb@audit ~ </span></div>
-      <pre id="term"></pre>
+    <div class="mock" aria-hidden="true">
+      <div class="browser">
+        <div class="bar"><i></i><i></i><i></i><div class="url"><b>🔒</b> yourbusiness.co.uk</div></div>
+        <div class="page">
+          <div class="sk nav-sk"><b></b><em></em></div>
+          <div class="sk hero-sk"></div>
+          <div class="sk cards-sk"><div></div><div></div><div></div></div>
+          <div class="sk line-sk"></div>
+          <div class="sk line-sk s"></div>
+        </div>
+      </div>
+      <div class="float f1"><b>98</b><div>Performance<small>Lighthouse score</small></div></div>
+      <div class="float f2"><span class="sh">✓</span><div>Secured<small>HTTPS · hardened</small></div></div>
+      <div class="float f3"><b>+12</b><div>New enquiries<small>this week</small></div></div>
     </div>
   </div>
-  <a class="scroll-hint" href="#stats">SCROLL ↓</a>
 </section>
-
-<div class="stats" id="stats">
-  <div class="wrap">
-    <div class="stat reveal"><b>13 yrs</b><span>Metropolitan Police</span></div>
-    <div class="stat reveal"><b>SC</b><span>Security cleared</span></div>
-    <div class="stat reveal"><b>AWS</b><span>Security Specialty</span></div>
-    <div class="stat reveal"><b>1:1</b><span>You deal with me directly</span></div>
-  </div>
-</div>
 
 <section class="block" id="services">
   <div class="wrap">
-    <div class="kicker reveal">// SERVICES</div>
-    <h2 class="reveal">What I can do for you</h2>
-    <p class="muted reveal">Pick one, or I'll recommend where to start after a short chat.</p>
+    <div class="head">
+      <div class="kicker reveal">What I do</div>
+      <h2 class="reveal">Everything your business needs online</h2>
+      <p class="muted reveal">From a sharp five-page site to a custom system that runs part of your business, all done by one person who answers the phone.</p>
+    </div>
     <div class="grid">
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.6 8 9.5 4.6-.9 8-4.5 8-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Security Health Check</h3><p>A fixed-price review of your Microsoft 365, devices, backups and cloud accounts, with a prioritised list of fixes you can act on straight away.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14 -1.5 7 5-3 5 3-1.5-7"/></svg></div><h3>Cyber Essentials Readiness</h3><p>Get ready for Cyber Essentials / Plus: gap analysis, remediation and evidence, so you pass first time and can bid for contracts that need it.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><h3>DevSecOps &amp; CI/CD Security</h3><p>Secure GitLab or GitHub pipelines: SAST, dependency and container scanning, secrets detection and policy gates that don't slow developers down.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.5 1.5A3.8 3.8 0 0 1 17.5 18z"/></svg></div><h3>AWS &amp; Cloud Security</h3><p>Account hardening, IAM reviews, Terraform guardrails, logging and alerting, plus FinOps quick wins that often pay for the engagement.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div><h3>ISO 27001 &amp; Customer Audits</h3><p>Policies, risk registers and answers to long customer security questionnaires, written so they're true and you can keep them up to date.</p></div>
-      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div><h3>Fractional Security Lead</h3><p>A security lead on call a few days a month: vulnerability management, incident readiness, staff awareness and a roadmap the board understands.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/></svg></div><h3>Website design</h3><p>Modern, mobile-first websites that look professional, load fast and turn visitors into enquiries.</p><ul><li>SEO and Google Business ready</li><li>Quote and contact forms</li><li>Galleries, reviews, service-area pages</li></ul></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/></svg></div><h3>Bespoke web apps</h3><p>Custom tools built around how you actually work, instead of forcing you into another monthly subscription.</p><ul><li>Booking and quoting systems</li><li>Customer and staff portals</li><li>Calculators, dashboards, automations</li></ul></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.5 1.5A3.8 3.8 0 0 1 17.5 18z"/><path d="m10 13 2 2 3-3"/></svg></div><h3>Hosting &amp; care</h3><p>Fast, monitored hosting with backups, security updates and small changes handled for you each month.</p><ul><li>Business email that lands in the inbox</li><li>SSL, backups, uptime monitoring</li><li>Content updates on request</li></ul></div>
+      <div class="card sec reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 8.6 8 9.5 4.6-.9 8-4.5 8-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Cyber security</h3><p>Practical security for small businesses from an SC-cleared security lead, in plain English.</p><ul><li>Microsoft 365 &amp; cloud health checks</li><li>Cyber Essentials readiness</li><li>DevSecOps &amp; AWS security</li></ul></div>
     </div>
   </div>
 </section>
 
-<section class="block" id="about">
+<section class="block" id="work" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker reveal">Recent work</div>
+      <h2 class="reveal">Real businesses, real results</h2>
+      <p class="muted reveal">A few of the local businesses I build for and look after.</p>
+    </div>
+    <div class="work">
+      <a class="proj reveal" href="https://www.apexsolargroupltd.co.uk" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/apex.webp" alt="Apex Solar Group website homepage" loading="lazy" width="800" height="500"></div>
+        <div class="body"><h3>Apex Solar Group</h3><p>Lead-generating site for a nationwide solar installer, with a savings calculator, project gallery and a staff portal behind it.</p>
+          <div class="tags"><span>Website</span><span>Web app</span><span>Portal</span></div><span class="visit">Visit site ↗</span></div>
+      </a>
+      <a class="proj reveal" href="https://www.pmcleaning.net" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/pmcleaning.webp" alt="PM Carpet Cleaning website homepage" loading="lazy" width="800" height="500"></div>
+        <div class="body"><h3>PM Carpet Cleaning</h3><p>Fast, SEO-focused site for a fourth-generation cleaning firm, with quick-quote forms and local area pages on hardened hosting.</p>
+          <div class="tags"><span>Website</span><span>Local SEO</span><span>Hosting</span></div><span class="visit">Visit site ↗</span></div>
+      </a>
+      <a class="proj reveal" href="https://southbourne-electrical.co.uk" target="_blank" rel="noopener">
+        <div class="shot"><img src="img/southbourne.webp" alt="Southbourne Electrical Services website homepage" loading="lazy" width="800" height="500"></div>
+        <div class="body"><h3>Southbourne Electrical</h3><p>Clean, professional site for a commercial electrical contractor that showcases their projects and accreditations.</p>
+          <div class="tags"><span>Website</span><span>Branding</span><span>Hosting</span></div><span class="visit">Visit site ↗</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="process">
+  <div class="wrap">
+    <div class="head">
+      <div class="kicker reveal">How it works</div>
+      <h2 class="reveal">Simple, no jargon</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3>Free chat</h3><p>We talk about your business, your customers and what you need the site or app to do.</p></div>
+      <div class="step reveal"><h3>Fixed quote</h3><p>A clear price and timeline up front. No surprises, no hourly meter running.</p></div>
+      <div class="step reveal"><h3>Design &amp; build</h3><p>You see progress as it happens and get a say before anything goes live.</p></div>
+      <div class="step reveal"><h3>Launch &amp; look after</h3><p>Go live on fast, secure hosting, with ongoing care so it keeps working for you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about" style="background:var(--bg2)">
   <div class="wrap about">
     <div>
-      <div class="kicker reveal">// ABOUT</div>
-      <h2 class="reveal">Thinks like an attacker. Works like an engineer.</h2>
-      <p class="muted reveal">I'm James Barker, a cyber security and DevSecOps lead based in Uxbridge. I spent 13 years in the Metropolitan Police before moving into security engineering, building secure cloud platforms, pipelines and vulnerability management programmes for SaaS companies and suppliers to the public sector.</p>
-      <p class="muted reveal" style="margin-top:14px">You deal with me directly, from first call to final fix, and I explain things like a person.</p>
+      <div class="kicker reveal">About</div>
+      <h2 class="reveal">A web developer who thinks like a security pro</h2>
+      <p class="muted reveal">I'm James Barker, based in Uxbridge. By day I lead cyber security for a software company; before that I built and secured cloud platforms and spent 13 years in the Metropolitan Police.</p>
+      <p class="muted reveal" style="margin-top:14px">That means your website or app is built properly from the start: fast, maintainable and locked down. You deal with me directly, from first chat to launch and beyond.</p>
+      <ul class="areas reveal">
+        <li>Uxbridge</li><li>Iver</li><li>Langley</li><li>Slough</li><li>West Drayton</li><li>Denham</li><li>Gerrards Cross</li><li>Ickenham</li><li>Hillingdon</li><li>Hayes</li><li>Ruislip</li><li>Remote, UK-wide</li>
+      </ul>
     </div>
-    <div class="timeline reveal">
-      <div><small>2011 – 2024</small><h3>Metropolitan Police</h3><p>Specialist firearms, surveillance and intelligence. Acting Sergeant.</p></div>
-      <div><small>2023 – 2026</small><h3>DevSecOps &amp; Platform Engineering Lead</h3><p>AWS security, Terraform, GitLab CI/CD, SIEM and FinOps for an EdTech SaaS platform.</p></div>
-      <div><small>2026 →</small><h3>Cyber Security Lead</h3><p>EDR, application security, Microsoft 365 / Entra, vulnerability management and ISO 27001 for a public-sector software supplier.</p></div>
+    <div class="facts reveal">
+      <div class="fact"><b class="grad">1:1</b><span>You work with me directly</span></div>
+      <div class="fact"><b class="grad">SC</b><span>Security cleared</span></div>
+      <div class="fact"><b class="grad">AWS</b><span>Security Specialty certified</span></div>
+      <div class="fact"><b class="grad">13 yrs</b><span>Metropolitan Police</span></div>
     </div>
-  </div>
-</section>
-
-<section class="block" id="areas">
-  <div class="wrap">
-    <div class="kicker reveal">// COVERAGE</div>
-    <h2 class="reveal">Local, on-site and remote</h2>
-    <p class="muted reveal">On-site across Hillingdon and South Bucks. Remote anywhere in the UK.</p>
-    <ul class="areas reveal">
-      <li>Uxbridge</li><li>Iver &amp; Iver Heath</li><li>Langley</li><li>Slough</li>
-      <li>West Drayton</li><li>Cowley</li><li>Denham</li><li>Gerrards Cross</li>
-      <li>Ickenham</li><li>Hillingdon</li><li>Hayes</li><li>Ruislip</li>
-    </ul>
   </div>
 </section>
 
 <section class="block" id="contact">
   <div class="wrap">
     <div class="contact reveal">
-      <div class="kicker">// GET IN TOUCH</div>
-      <h2>Not sure where you stand?</h2>
-      <p class="lead">Tell me a little about your business and what's worrying you. I'll reply within one working day, and the first call is free.</p>
-      <!-- ponytail: Formspree handles delivery + spam; swap action URL if you ever self-host -->
+      <div class="kicker">Get in touch</div>
+      <h2>Let's build something good</h2>
+      <p class="lead">Tell me a bit about your business and what you need. I'll reply within one working day with ideas and a rough price.</p>
       <form id="cf" class="form" action="https://formspree.io/f/mgayabpn" method="POST">
         <div class="row">
           <label>Name<input name="name" required maxlength="100" autocomplete="name"></label>
           <label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
         </div>
-        <label><span>Company <span class="opt">(optional)</span></span><input name="company" maxlength="150" autocomplete="organization"></label>
-        <label>How can I help?<textarea name="message" required maxlength="4000" rows="5"></textarea></label>
+        <div class="row">
+          <label><span>Business <span class="opt">(optional)</span></span><input name="company" maxlength="150" autocomplete="organization"></label>
+          <label>I'm interested in
+            <select name="interest">
+              <option>A new website</option><option>A bespoke web app</option><option>Hosting &amp; care</option><option>Cyber security</option><option>Not sure yet</option>
+            </select>
+          </label>
+        </div>
+        <label>Tell me more<textarea name="message" required maxlength="4000" rows="5"></textarea></label>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
         <input type="hidden" name="_subject" value="New enquiry – jbwebsolutions.co.uk">
         <button class="btn" type="submit">Send message →</button>
-        <p class="note" id="cf-status" role="status">Prefer email? <a href="mailto:contact@jbwebsolutions.co.uk">contact@jbwebsolutions.co.uk</a>. Your details are only used to reply to you and are delivered via Formspree.</p>
+        <p class="note" id="cf-status" role="status">Prefer email? <a href="mailto:info@jbwebsolutions.co.uk">info@jbwebsolutions.co.uk</a>. Your details are only used to reply to you and are delivered via Formspree.</p>
       </form>
     </div>
   </div>
@@ -293,27 +358,17 @@
 </main>
 
 <footer>
-  <div class="wrap"><span>© <span id="yr"></span> JB CyberSecurity · Uxbridge, Middlesex</span><a href="#top">Back to top ↑</a></div>
+  <div class="wrap"><span>© <span id="yr"></span> JB Web Solutions · Uxbridge, Middlesex</span><a href="#top">Back to top ↑</a></div>
 </footer>
 
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
-const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* header shade on scroll */
 const hdr = document.querySelector('header');
 addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 20), { passive:true });
 
-/* reveal on scroll */
-const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { threshold:.15 });
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add('in'), io.unobserve(e.target))), { threshold:.12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-/* card spotlight follows mouse */
-document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => {
-  const r = c.getBoundingClientRect();
-  c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
-  c.style.setProperty('--my', (e.clientY - r.top) + 'px');
-}));
 
 /* contact form: submit in-page; without JS it still posts normally */
 const cf = document.getElementById('cf'), st = document.getElementById('cf-status');
@@ -327,109 +382,9 @@ cf.addEventListener('submit', async e => {
     st.className = 'note ok'; st.textContent = '✔ Thanks, message received. I\'ll reply within one working day.';
   } catch {
     btn.disabled = false; btn.textContent = 'Send message →';
-    st.className = 'note err'; st.innerHTML = 'Sorry, that didn\'t send. Please email <a href="mailto:contact@jbwebsolutions.co.uk">contact@jbwebsolutions.co.uk</a>.';
+    st.className = 'note err'; st.innerHTML = 'Sorry, that didn\'t send. Please email <a href="mailto:info@jbwebsolutions.co.uk">info@jbwebsolutions.co.uk</a>.';
   }
 });
-
-/* network canvas: nodes, links, travelling packets, cursor lights nodes up */
-(() => {
-  const cv = document.getElementById('net'), cx = cv.getContext('2d');
-  let W, H, nodes = [], packets = [], mouse = { x:-1e4, y:-1e4 };
-  const LINK = 150, dpr = Math.min(devicePixelRatio || 1, 2);
-  function size() {
-    W = cv.clientWidth; H = cv.clientHeight;
-    cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const n = Math.round(W * H / 14000); // ponytail: O(n²) link scan, fine up to ~200 nodes
-    nodes = Array.from({ length:Math.min(n, 160) }, () => ({
-      x:Math.random() * W, y:Math.random() * H,
-      vx:(Math.random() - .5) * .35, vy:(Math.random() - .5) * .35,
-      r:Math.random() * 1.6 + .8, hot:Math.random() < .06
-    }));
-  }
-  cv.parentElement.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
-  cv.parentElement.addEventListener('pointerleave', () => mouse.x = mouse.y = -1e4);
-
-  function frame() {
-    cx.clearRect(0, 0, W, H);
-    for (const p of nodes) {
-      p.x += p.vx; p.y += p.vy;
-      if (p.x < 0 || p.x > W) p.vx *= -1;
-      if (p.y < 0 || p.y > H) p.vy *= -1;
-    }
-    for (let i = 0; i < nodes.length; i++) for (let j = i + 1; j < nodes.length; j++) {
-      const a = nodes[i], b = nodes[j], d = Math.hypot(a.x - b.x, a.y - b.y);
-      if (d < LINK) {
-        const near = Math.hypot((a.x + b.x) / 2 - mouse.x, (a.y + b.y) / 2 - mouse.y) < 160;
-        cx.strokeStyle = near ? `rgba(34,211,166,${.6 * (1 - d / LINK)})` : `rgba(56,189,248,${.16 * (1 - d / LINK)})`;
-        cx.lineWidth = near ? 1.2 : .7;
-        cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke();
-        if (!still && packets.length < 40 && Math.random() < .0009) packets.push({ a, b, t:0, s:.008 + Math.random() * .012, bad:Math.random() < .15 });
-      }
-    }
-    for (const p of nodes) {
-      const near = Math.hypot(p.x - mouse.x, p.y - mouse.y) < 160;
-      cx.fillStyle = p.hot || near ? '#22d3a6' : 'rgba(147,197,253,.55)';
-      cx.shadowBlur = p.hot || near ? 12 : 0; cx.shadowColor = '#22d3a6';
-      cx.beginPath(); cx.arc(p.x, p.y, near ? p.r + 1 : p.r, 0, 7); cx.fill();
-    }
-    packets = packets.filter(k => (k.t += k.s) < 1);
-    for (const k of packets) {
-      const x = k.a.x + (k.b.x - k.a.x) * k.t, y = k.a.y + (k.b.y - k.a.y) * k.t;
-      cx.fillStyle = cx.shadowColor = k.bad ? '#f87171' : '#5eead4'; cx.shadowBlur = 14;
-      cx.beginPath(); cx.arc(x, y, 2.2, 0, 7); cx.fill();
-    }
-    cx.shadowBlur = 0;
-    if (!still) requestAnimationFrame(frame);
-  }
-  addEventListener('resize', () => { size(); if (still) frame(); });
-  size(); frame();
-})();
-
-/* typing terminal: plays an example audit on a loop */
-(() => {
-  const el = document.getElementById('term');
-  const script = [
-    ['<span class="p">$</span> ', 'jb-audit --target your-business --scope full', 'type'],
-    ['<span class="m">  resolving assets… 42 endpoints, 3 cloud accounts, 1 M365 tenant</span>', '', 'line'],
-    ['<span class="c">[scan]</span> identity &amp; access      ', '', 'line'],
-    ['  <span class="w">[!]</span> 3 stale admin accounts, MFA not enforced', '', 'line'],
-    ['<span class="c">[scan]</span> cloud posture           ', '', 'line'],
-    ['  <span class="w">[!]</span> public S3 bucket: backups-2023', '', 'line'],
-    ['<span class="c">[scan]</span> ci/cd pipelines         ', '', 'line'],
-    ['  <span class="w">[!]</span> AWS key committed in repo history', '', 'line'],
-    ['<span class="p">$</span> ', 'jb-fix --apply --plain-english-report', 'type'],
-    ['  <span class="ok">[✓]</span> MFA enforced · admins pruned', '', 'line'],
-    ['  <span class="ok">[✓]</span> bucket locked · keys rotated · secret scanning on', '', 'line'],
-    ['  risk score <span class="bar"><b id="sb" style="width:58%"></b></span> <span id="sc" class="w">58</span>', '', 'score'],
-    ['<span class="ok">  ✔ done. report sent to the board, in plain English.</span>', '', 'line'],
-  ];
-  const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const cur = '<span class="cursor"></span>';
-  async function run() {
-    for (;;) {
-      let out = '';
-      for (const [pre, typed, kind] of script) {
-        if (kind === 'type') {
-          for (let i = 0; i <= typed.length; i++) { el.innerHTML = out + pre + typed.slice(0, i) + cur; await sleep(still ? 0 : 28 + Math.random() * 40); }
-          out += pre + typed + '\n'; await sleep(350);
-        } else {
-          out += pre + '\n'; el.innerHTML = out + cur;
-          if (kind === 'score' && !still) {
-            await sleep(200);
-            document.getElementById('sb').style.width = '94%';
-            const sc = document.getElementById('sc');
-            for (let v = 58; v <= 94; v++) { sc.textContent = v; await sleep(35); }
-            sc.className = 'ok'; out = el.innerHTML.replace(cur, '');
-          }
-          await sleep(still ? 0 : 420);
-        }
-      }
-      if (still) return;
-      await sleep(4000);
-    }
-  }
-  run();
-})();
 </script>
 </body>
 </html>
