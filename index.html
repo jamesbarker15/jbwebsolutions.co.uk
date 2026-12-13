@@ -346,7 +346,7 @@
       <div class="kicker">Get in touch</div>
       <h2>Let's build something good</h2>
       <p class="lead">Tell me a bit about your business and what you need. I'll reply within one working day with ideas and a rough price.</p>
-      <form id="cf" class="form" action="https://formspree.io/f/mgayabpn" method="POST">
+      <form id="cf" class="form" action="https://jbw-contact.james-barker132.workers.dev" method="POST">
         <div class="row">
           <label>Name<input name="name" required maxlength="100" autocomplete="name"></label>
           <label>Email<input type="email" name="email" required maxlength="200" autocomplete="email"></label>
@@ -362,6 +362,7 @@
         <label>Tell me more<textarea name="message" required maxlength="4000" rows="5"></textarea></label>
         <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
         <input type="hidden" name="_subject" value="New enquiry – jbwebsolutions.co.uk">
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGtzJWNb-f5GYhy9"></div>
         <button class="btn" type="submit">Send message →</button>
         <p class="note" id="cf-status" role="status">Prefer email? <a href="mailto:info@jbwebsolutions.co.uk">info@jbwebsolutions.co.uk</a>. Your details are only used to reply to you and are delivered via Formspree.</p>
       </form>
@@ -374,6 +375,7 @@
   <div class="wrap"><span>© <span id="yr"></span> JB Web Solutions · Uxbridge, Middlesex</span><a href="#top">Back to top ↑</a></div>
 </footer>
 
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script>
 document.getElementById('yr').textContent = new Date().getFullYear();
 
@@ -390,7 +392,7 @@ cf.addEventListener('submit', async e => {
   const btn = cf.querySelector('button'); btn.disabled = true; btn.textContent = 'Sending…';
   try {
     const r = await fetch(cf.action, { method:'POST', body:new FormData(cf), headers:{ Accept:'application/json' } });
-    if (!r.ok) throw 0;
+    if (!r.ok) { if (window.turnstile) turnstile.reset(); throw 0; }
     cf.querySelectorAll('label,.row,button').forEach(el => el.remove());
     st.className = 'note ok'; st.textContent = '✔ Thanks, message received. I\'ll reply within one working day.';
   } catch {
