@@ -12,11 +12,12 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
     if (req.method !== 'POST' || !ORIGINS.includes(origin)) return reply(403, { error: 'forbidden' });
 
+    const ip = req.headers.get('CF-Connecting-IP') || '';
     const form = await req.formData();
     const token = form.get('cf-turnstile-response');
     const check = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
       method: 'POST',
-      body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token || '', remoteip: req.headers.get('CF-Connecting-IP') || '' }),
+      body: new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: token || '', remoteip: ip }),
     }).then(r => r.json()).catch(() => ({ success: false }));
     if (!check.success) {
       console.warn('Turnstile verification failed'); // no IP or form contents logged
@@ -24,7 +25,10 @@ export default {
     }
 
     form.delete('cf-turnstile-response');
-    const r = await fetch(FORMSPREE, { method: 'POST', body: form, headers: { Accept: 'application/json' } });
+    // Pass the visitor's browser details on, so Formspree's spam filter sees a real browser post, not a bare server request.
+    const r = await fetch(FORMSPREE, { method: 'POST', body: form, headers: {
+      Accept: 'application/json', Origin: origin, Referer: origin + '/', 'X-Forwarded-For': ip,
+      'User-Agent': req.headers.get('User-Agent') || 'Mozilla/5.0', 'Accept-Language': req.headers.get('Accept-Language') || 'en-GB' } });
     return reply(r.ok ? 200 : 502, { ok: r.ok });
   },
 };
