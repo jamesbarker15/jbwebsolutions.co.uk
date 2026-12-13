@@ -1,0 +1,4 @@
+name = "jbw-contact"
+main = "contact.js"
+compatibility_date = "2026-12-01"
+# Secret: wrangler secret put TURNSTILE_SECRET
