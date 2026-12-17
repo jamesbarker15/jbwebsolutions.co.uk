@@ -177,3 +177,12 @@
 .wa-float:hover .wa-tip{opacity:1}
 @keyframes wa-pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.15);opacity:0}}
 @media (prefers-reduced-motion:reduce){.wa-float::before{animation:none}}
+
+/* client reviews */
+.quote{margin:24px 0 0;max-width:760px}
+.quote .stars{color:#FBBC05;letter-spacing:2px}
+.quote blockquote{margin:10px 0 14px;font-size:1.05rem;line-height:1.7}
+.quote blockquote p{margin:0}
+.quote figcaption{font-weight:600}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.quotes .quote{margin:0;max-width:none}
