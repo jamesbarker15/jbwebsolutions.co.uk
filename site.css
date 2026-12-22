@@ -49,6 +49,7 @@
   .btn.ghost { background:rgba(255,255,255,.04); border:1px solid var(--line); box-shadow:none; color:var(--text); }
   .trust { display:flex; flex-wrap:wrap; gap:18px; margin-top:34px; color:var(--muted); font-size:14px; }
   .rating { display:inline-flex; align-items:center; gap:10px; margin-top:26px; padding:8px 14px 8px 10px; border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.03); font-size:14px; color:var(--muted); }
+  a.rating { text-decoration:none; transition:border-color .2s; } a.rating:hover { border-color:var(--b); }
   .rating .g { width:22px; height:22px; flex:none; }
   .rating .stars { color:#fbbf24; letter-spacing:1px; font-size:15px; }
   .rating b { color:var(--text); }
@@ -88,6 +89,7 @@
   .muted { color:var(--muted); }
   .head { max-width:640px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; margin-top:44px; }
+  .grid.three { grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr)); }
   .card { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:28px; transition:transform .25s, border-color .25s; }
   .card:hover { transform:translateY(-4px); border-color:rgba(124,108,255,.5); }
   .ico { width:46px; height:46px; border-radius:12px; display:grid; place-items:center; background:rgba(124,108,255,.13); border:1px solid rgba(124,108,255,.35); margin-bottom:18px; }
